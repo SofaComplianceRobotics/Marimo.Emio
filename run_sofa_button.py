@@ -1,3 +1,8 @@
+################# AI HEADER DISCLAIMER #################
+# The majority of this file was generated using AI.
+# Reviewed by : Eulalie Coevoet                    
+########################################################
+
 import marimo
 
 __generated_with = "0.26.1"
@@ -17,14 +22,14 @@ def _():
     import os
 
     # Edit these paths to match your setup. 
-    PATH_TO_EMIO_LABS = Path("/home/eulalie/Softs/EmioLabs-releases/emio-v26.06.01/emio-labs-v26.06.01_linux_amd64")  # Windows: Path(r"C:\Users\YOU\AppData\Local\Programs\emio-labs")
+    PATH_TO_EMIO_LABS = Path("PATH/TO/emio-labs")  # Windows: Path(r"C:\Users\YOU\AppData\Local\Programs\emio-labs")
     SOFA_ROOT = PATH_TO_EMIO_LABS / "resources" / "sofa"
 
     # Emio assets (scenes, parts, meshes). Use ONE of the two options from the docs:
     # ASSETS = PATH_TO_EMIO_LABS / "assets"   # option 1: installation folder
-    ASSETS = Path.home() / "emio-labs" / "v26.06.01" / "assets"  # option 2: folder created at first Emio Labs launch
+    ASSETS = Path.home() / "emio-labs" / "VERSION" / "assets"  # option 2: folder created at first Emio Labs launch
 
-    SCENE = Path.home() / "emio-labs" / "v26.06.01" / "assets" / "labs" / "introduction" / "introduction.py"  # your SOFA scene
+    SCENE = Path.home() / "emio-labs" / "VERSION" / "assets" / "labs" / "introduction" / "introduction.py"  # your SOFA scene
 
     return ASSETS, Path, SCENE, SOFA_ROOT, mo, os, subprocess, sys
 
